@@ -1,0 +1,17 @@
+{
+  "name": "@subdownload/api",
+  "version": "1.0.0",
+  "description": "SubDownload YouTube API SDK",
+  "main": "subdownload.js",
+  "exports": {
+    ".": {
+      "import": "./subdownload.js",
+      "require": "./subdownload.js"
+    }
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["youtube", "transcript", "subtitles", "api"],
+  "license": "MIT"
+}
