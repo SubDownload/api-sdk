@@ -1,8 +1,8 @@
 # SubDownload API SDK
 
-[SubDownload](https://subdownload.com) YouTube 字幕 API 公式 SDK。
+[SubDownload](https://subdownload.com?utm_source=gthb_api_z3m3w5&utm_medium=code&utm_campaign=API) YouTube 字幕 API 公式 SDK。
 
-**[API ドキュメント](https://api.subdownload.com/docs/api)** | **[API Key を取得](https://subdownload.com/dashboard)**
+**[API ドキュメント](https://api.subdownload.com/docs/api?utm_source=gthb_api_z3m3w5&utm_medium=code&utm_campaign=API)** | **[API Key を取得](https://subdownload.com/dashboard?utm_source=gthb_api_z3m3w5&utm_medium=code&utm_campaign=API)**
 
 [English](./README.md) | [中文](./README.zh.md)
 
@@ -21,7 +21,7 @@
 
 ### 1. API Key を取得
 
-[subdownload.com](https://subdownload.com) でアカウントを作成し、ダッシュボードから API Key（`sk_live_` で始まる）を取得してください。
+[subdownload.com](https://subdownload.com?utm_source=gthb_api_z3m3w5&utm_medium=code&utm_campaign=API) でアカウントを作成し、ダッシュボードから API Key（`sk_live_` で始まる）を取得してください。
 
 ### 2. 字幕を取得
 
@@ -127,7 +127,7 @@ YouTube 動画の字幕を取得します。リクエストごとに 1 credit �
 }
 ```
 
-API ドキュメント: [api.subdownload.com/docs/api](https://api.subdownload.com/docs/api)
+API ドキュメント: [api.subdownload.com/docs/api](https://api.subdownload.com/docs/api?utm_source=gthb_api_z3m3w5&utm_medium=code&utm_campaign=API)
 
 ## ライセンス
 

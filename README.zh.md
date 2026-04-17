@@ -1,8 +1,8 @@
 # SubDownload API SDK
 
-[SubDownload](https://subdownload.com) YouTube 字幕 API 官方 SDK。
+[SubDownload](https://subdownload.com?utm_source=gthb_api_z3m3w5&utm_medium=code&utm_campaign=API) YouTube 字幕 API 官方 SDK。
 
-**[API 文档](https://api.subdownload.com/docs/api)** | **[获取 API Key](https://subdownload.com/dashboard)**
+**[API 文档](https://api.subdownload.com/docs/api?utm_source=gthb_api_z3m3w5&utm_medium=code&utm_campaign=API)** | **[获取 API Key](https://subdownload.com/dashboard?utm_source=gthb_api_z3m3w5&utm_medium=code&utm_campaign=API)**
 
 [English](./README.md) | [日本語](./README.ja.md)
 
@@ -21,7 +21,7 @@
 
 ### 1. 获取 API Key
 
-在 [subdownload.com](https://subdownload.com) 注册账号，从控制台获取 API Key（以 `sk_live_` 开头）。
+在 [subdownload.com](https://subdownload.com?utm_source=gthb_api_z3m3w5&utm_medium=code&utm_campaign=API) 注册账号，从控制台获取 API Key（以 `sk_live_` 开头）。
 
 ### 2. 获取字幕
 
@@ -127,7 +127,7 @@ println!("{}", resp.data.text);
 }
 ```
 
-完整 API 文档: [api.subdownload.com/docs/api](https://api.subdownload.com/docs/api)
+完整 API 文档: [api.subdownload.com/docs/api](https://api.subdownload.com/docs/api?utm_source=gthb_api_z3m3w5&utm_medium=code&utm_campaign=API)
 
 ## 许可证
 

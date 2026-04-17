@@ -1,8 +1,8 @@
 # SubDownload API SDK
 
-Official SDKs for the [SubDownload](https://subdownload.com) YouTube Transcript API.
+Official SDKs for the [SubDownload](https://subdownload.com?utm_source=gthb_api_z3m3w5&utm_medium=code&utm_campaign=API) YouTube Transcript API.
 
-**[API Documentation](https://api.subdownload.com/docs/api)** | **[Get API Key](https://subdownload.com/dashboard)**
+**[API Documentation](https://api.subdownload.com/docs/api?utm_source=gthb_api_z3m3w5&utm_medium=code&utm_campaign=API)** | **[Get API Key](https://subdownload.com/dashboard?utm_source=gthb_api_z3m3w5&utm_medium=code&utm_campaign=API)**
 
 [中文](./README.zh.md) | [日本語](./README.ja.md)
 
@@ -21,7 +21,7 @@ Official SDKs for the [SubDownload](https://subdownload.com) YouTube Transcript 
 
 ### 1. Get your API key
 
-Sign up at [subdownload.com](https://subdownload.com) and get your API key from the dashboard. Keys start with `sk_live_`.
+Sign up at [subdownload.com](https://subdownload.com?utm_source=gthb_api_z3m3w5&utm_medium=code&utm_campaign=API) and get your API key from the dashboard. Keys start with `sk_live_`.
 
 ### 2. Fetch a transcript
 
@@ -138,7 +138,7 @@ Fetch transcript for a YouTube video. Costs 1 credit per request.
 }
 ```
 
-Full API documentation: [api.subdownload.com/docs/api](https://api.subdownload.com/docs/api)
+Full API documentation: [api.subdownload.com/docs/api](https://api.subdownload.com/docs/api?utm_source=gthb_api_z3m3w5&utm_medium=code&utm_campaign=API)
 
 ## License
 
